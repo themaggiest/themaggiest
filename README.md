@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-My name is Maggie, and I'm a math student at Tulane. A few facts about me:
-* I like cooking, sewing, and taking walks
+My name is Maggie, and I'm a mathematician. A few facts about me:
+* I like cooking, sewing, taking walks, and making things
 * My favorite book (at the moment) is *Tomorrow and Tomorrow and Tomorrow*
 * I'm from Lafayette, Louisiana, which is home to the Cupid Shuffle!
 
